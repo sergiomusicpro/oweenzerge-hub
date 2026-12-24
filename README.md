@@ -1,16 +1,21 @@
-## Hi there 👋
+# SERGIO AI
+Electronic music × data × creative technology
 
-<!--
-**oweenzerge-hub/oweenzerge-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a DJ and electronic music producer exploring how sound, AI and data shape digital experiences.
 
-Here are some ideas to get you started:
+## 🎛 Sound
+Middle Eastern techno, dark techno and techno-trance — from BPM and key to the atmosphere of a DJ set.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 Data & digital
+Audience and content analytics, structured information, monitoring and AI-assisted web projects.
+
+## 🧰 In the mix
+Music: Suno · Rekordbox · Audacity
+
+Data: Google Analytics 4 · Search Console · Supermetrics
+
+Creative tech: ChatGPT · Cloudflare
+
+## 🔗 Listen & explore
+SERGIO AI MUSIC — releases, DJ sets and live performances.
+https://sergio-music.pro
